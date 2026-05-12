@@ -1,4 +1,4 @@
-# 
+# instant opensea sniper bot | mint-detection + price-impact-analysis is the best opensea sniper bot, featuring mint-detection and price-impact-analysis. Fast, smart, and optimized
 
 
 
